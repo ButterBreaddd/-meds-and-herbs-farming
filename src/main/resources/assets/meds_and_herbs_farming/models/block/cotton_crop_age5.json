@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "meds_and_herbs_farming:block/cotton_crop_5",
+    "particle": "meds_and_herbs_farming:block/cotton_crop_5"
+  },
+  "render_type": "cutout"
+}

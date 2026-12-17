@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:artemisia"
+    },
+    {
+      "item": "meds_and_herbs:artemisia"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:artemisia_seeds",
+    "count": 4
+  }
+}

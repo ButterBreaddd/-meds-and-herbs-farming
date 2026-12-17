@@ -1,0 +1,80 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+# 代码原创（MIT）；美术资源借用自 Meds and Herbs，详见 jar 内 LICENSE 与 NOTICE.md
+license="MIT (code) + AFL-3.0 (third-party assets, see NOTICE.md)"
+
+[[mods]]
+modId="meds_and_herbs_farming"
+version="1.0.0"
+displayName="Meds and Herbs: Farming"
+logoFile="icon.png"
+# 模组作者（原创代码/数据）；第三方素材署名放在 credits，别混在一起
+authors="Butter__Bread__"
+credits="Plant growth-stage textures and models from Meds and Herbs 1.20.1 by ChebyPattern (AFL-3.0)"
+description='''
+Adds the seed + growth-stage planting system from Meds and Herbs 1.20.1 to 1.21.1.
+(The 1.21.1 base mod only keeps the mature plant blocks, with no seeds and no growing.)
+
+把 Meds and Herbs 1.20.1 版里的「种子 + 分阶段生长」机制补进 1.21.1 版。
+1.21.1 本体只保留了成品植物方块（芦荟/长春花/颠茄/洋甘菊/蒿/罂粟/棉花/草木樨），
+既没有种子也不能自己种。这个扩展补上了：
+  - 8 种种子（从对应植物的果实/花/纤维制作）；
+  - 分阶段生长方块，生长规则与原版作物一致（只能种耕地、看肥力与光照、骨粉 2~5 级）；
+  - 长到最后一阶段后自动替换成 1.21.1 本体原来的成品植物方块；
+  - 收割掉 1~3 个种子，野外植物挖掉 0~2 个种子，种子可堆肥；
+  - 车前草用车前草叶种在耕地上，同样有生长阶段。
+
+装 Jade 的话，准星指到作物（含成熟后的成品）都能看到生长状态；没装 Jade 也一切正常。
+装 EclipticSeasons（节气）时，各草药按现实生长习性适配季节。
+装 Farmer's Delight 时，用小刀割成熟的蒿/棉花/草木樨会额外掉落草秆。
+
+需要 Meds and Herbs 1.21.1 本体。
+
+素材署名：植物分阶段贴图与 3D 模型取自 Meds and Herbs 1.20.1（作者 ChebyPattern，
+AFL-3.0），完整清单见 jar 内 NOTICE.md。本模组不含任何本体的 Java 代码。
+'''
+
+[[dependencies.meds_and_herbs_farming]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.meds_and_herbs_farming]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.meds_and_herbs_farming]]
+    modId="meds_and_herbs"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# 可选：Jade（显示生长状态）。没装也不影响本模组任何功能。
+[[dependencies.meds_and_herbs_farming]]
+    modId="jade"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+# 可选：EclipticSeasons（节气，按真实习性适配草药季节）。
+[[dependencies.meds_and_herbs_farming]]
+    modId="eclipticseasons"
+    type="optional"
+    versionRange="[0.15,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# 可选：Farmer's Delight（农夫乐事，割成熟作物额外掉草秆）。
+[[dependencies.meds_and_herbs_farming]]
+    modId="farmersdelight"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"

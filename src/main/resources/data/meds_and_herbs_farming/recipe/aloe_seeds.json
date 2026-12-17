@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:aloe_fruit"
+    },
+    {
+      "item": "meds_and_herbs:aloe_fruit"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:aloe_seeds",
+    "count": 4
+  }
+}

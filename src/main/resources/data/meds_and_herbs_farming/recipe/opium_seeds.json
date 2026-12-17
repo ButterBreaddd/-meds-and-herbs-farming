@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:opium"
+    },
+    {
+      "item": "meds_and_herbs:opium"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:opium_seeds",
+    "count": 4
+  }
+}

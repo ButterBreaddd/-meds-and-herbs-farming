@@ -1,0 +1,36 @@
+{
+  "values": {
+    "meds_and_herbs_farming:aloe_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:vinca_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:belladonna_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:chamomile_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:artemisia_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:opium_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:cotton_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    },
+    "meds_and_herbs_farming:sweet_clover_seeds": {
+      "chance": 0.3,
+      "can_villager_compost": true
+    }
+  }
+}

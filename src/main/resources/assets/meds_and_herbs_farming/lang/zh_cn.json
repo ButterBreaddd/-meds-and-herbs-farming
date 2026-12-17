@@ -1,0 +1,19 @@
+{
+  "block.meds_and_herbs_farming.aloe_crop": "芦荟作物",
+  "block.meds_and_herbs_farming.vinca_crop": "长春花作物",
+  "block.meds_and_herbs_farming.belladonna_crop": "颠茄作物",
+  "block.meds_and_herbs_farming.chamomile_crop": "洋甘菊作物",
+  "block.meds_and_herbs_farming.artemisia_crop": "蒿作物",
+  "block.meds_and_herbs_farming.opium_crop": "罂粟作物",
+  "block.meds_and_herbs_farming.cotton_crop": "棉花作物",
+  "block.meds_and_herbs_farming.sweet_clover_crop": "草木樨作物",
+  "item.meds_and_herbs_farming.aloe_seeds": "芦荟种子",
+  "item.meds_and_herbs_farming.vinca_seeds": "长春花种子",
+  "item.meds_and_herbs_farming.belladonna_seeds": "颠茄种子",
+  "item.meds_and_herbs_farming.chamomile_seeds": "洋甘菊种子",
+  "item.meds_and_herbs_farming.artemisia_seeds": "蒿种子",
+  "item.meds_and_herbs_farming.opium_seeds": "罂粟种子",
+  "item.meds_and_herbs_farming.cotton_seeds": "棉花种子",
+  "item.meds_and_herbs_farming.sweet_clover_seeds": "草木樨种子",
+  "block.meds_and_herbs_farming.plantago_crop": "车前草作物"
+}

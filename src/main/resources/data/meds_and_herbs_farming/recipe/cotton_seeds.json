@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:cotton_fiber"
+    },
+    {
+      "item": "meds_and_herbs:cotton_fiber"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:cotton_seeds",
+    "count": 4
+  }
+}

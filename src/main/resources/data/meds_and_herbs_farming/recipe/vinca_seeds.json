@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:vinca"
+    },
+    {
+      "item": "meds_and_herbs:vinca"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:vinca_seeds",
+    "count": 4
+  }
+}

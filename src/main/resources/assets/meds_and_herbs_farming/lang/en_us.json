@@ -1,0 +1,19 @@
+{
+  "block.meds_and_herbs_farming.aloe_crop": "Aloe Crop",
+  "block.meds_and_herbs_farming.vinca_crop": "Vinca Crop",
+  "block.meds_and_herbs_farming.belladonna_crop": "Belladonna Crop",
+  "block.meds_and_herbs_farming.chamomile_crop": "Chamomile Crop",
+  "block.meds_and_herbs_farming.artemisia_crop": "Artemisia Crop",
+  "block.meds_and_herbs_farming.opium_crop": "Opium Crop",
+  "block.meds_and_herbs_farming.cotton_crop": "Cotton Crop",
+  "block.meds_and_herbs_farming.sweet_clover_crop": "Sweet Clover Crop",
+  "item.meds_and_herbs_farming.aloe_seeds": "Aloe Seeds",
+  "item.meds_and_herbs_farming.vinca_seeds": "Vinca Seeds",
+  "item.meds_and_herbs_farming.belladonna_seeds": "Belladonna Seeds",
+  "item.meds_and_herbs_farming.chamomile_seeds": "Chamomile Seeds",
+  "item.meds_and_herbs_farming.artemisia_seeds": "Artemisia Seeds",
+  "item.meds_and_herbs_farming.opium_seeds": "Opium Seeds",
+  "item.meds_and_herbs_farming.cotton_seeds": "Cotton Seeds",
+  "item.meds_and_herbs_farming.sweet_clover_seeds": "Sweet Clover Seeds",
+  "block.meds_and_herbs_farming.plantago_crop": "Plantago Crop"
+}

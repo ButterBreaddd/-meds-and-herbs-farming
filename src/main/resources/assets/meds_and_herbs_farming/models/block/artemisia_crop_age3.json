@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "meds_and_herbs_farming:block/artemisia_crop_3",
+    "particle": "meds_and_herbs_farming:block/artemisia_crop_3"
+  },
+  "render_type": "cutout"
+}

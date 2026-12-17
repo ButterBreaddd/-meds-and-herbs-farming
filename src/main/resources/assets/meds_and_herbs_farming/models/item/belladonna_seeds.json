@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "meds_and_herbs_farming:item/belladonna_seeds"
+  }
+}

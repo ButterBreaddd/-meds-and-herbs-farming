@@ -1,0 +1,68 @@
+MIT License
+
+Copyright (c) 2026 Butter__Bread__
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+===============================================================================
+关于本模组使用的第三方素材（IMPORTANT — Third-party assets）
+===============================================================================
+
+本模组的**代码**（Java 源码）为原创，采用上述 MIT 许可证。
+
+但 **assets/ 目录下的部分美术资源不是原创**，来自以下模组，按原作者的许可证使用：
+
+【Meds and Herbs 1.20.1 (v2.0.3)】
+  作者:        ChebyPattern
+  许可证:      Academic Free License v3.0 (AFL-3.0)
+  来源:        https://modrinth.com/mod/meds-and-herbs
+  使用内容:    植物分阶段贴图、种子贴图、3D 模型（详见 NOTICE.md 清单）
+  说明:        AFL-3.0 允许复制、修改与再分发，此处保留原作者署名。
+
+【Meds and Herbs 1.20.1 (v2.0.3) —— 车前草模型】
+  作者:        ChebyPattern
+  许可证:      Academic Free License v3.0 (AFL-3.0)
+  来源:        https://modrinth.com/mod/meds-and-herbs
+  使用内容:    plantago 模型（等比缩放为 4 个生长阶段 plantago_crop_age0..3）
+  说明:        AFL-3.0 允许修改与再分发，此处保留原作者署名。
+
+【Meds and Herbs 1.21.1 (v1.2.1)】
+  作者:        ChebyPattern, 木板
+  许可证:      GNU GPL 3.0
+  来源:        https://modrinth.com/mod/meds-and-herbs
+  使用内容:    plantago 方块/物品贴图（直接按资源 ID 引用，未复制进本模组）
+  说明:        本模组运行时依赖该版本存在；本模组不复制、不修改其任何文件。
+
+本模组不包含、也未修改 Meds and Herbs 的任何 Java 代码，
+仅通过资源 ID 与数据文件与其交互。
+
+===============================================================================
+关于许可证兼容性的说明
+===============================================================================
+
+AFL-3.0 与 GPL-3.0 被 FSF 认定为不兼容。为避免许可冲突，本模组：
+- 复制进 jar 的全部美术资源（64 个文件）均取自 1.20.1 版（AFL-3.0），
+  不复制 1.21.1 版（GPL-3.0）的任何文件；
+- 原创代码部分不复用任何 GPL-3.0 代码，只在「同时安装本体模组」的前提下
+  通过公开的资源 ID（如 meds_and_herbs:plantago）读取对方的贴图，
+  这属于运行时依赖而非代码合并；
+- 唯一的 GPL 相关产物是按资源 ID 引用的贴图，未被复制或修改。
+
+若你需要将本模组用于其他用途，请分别遵守上述两份许可证的条款。

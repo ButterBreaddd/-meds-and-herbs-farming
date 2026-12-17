@@ -1,0 +1,51 @@
+plugins {
+    id 'eclipse'
+    id 'net.neoforged.moddev' version '2.0.144'
+}
+
+version = '1.0.0'
+base.archivesName = 'meds_and_herbs_farming'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = "21.1.268"
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        meds_and_herbs_farming {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // 本体只用于运行时验证；编译期不依赖它的 Java 类（成熟方块按 id 懒查）
+    runtimeOnly files('libs/meds_and_herbs-1.2.1.jar')
+}
+
+processResources {
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand(version: project.version)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

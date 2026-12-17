@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "meds_and_herbs_farming:block/vinca_crop_1",
+    "particle": "meds_and_herbs_farming:block/vinca_crop_1"
+  },
+  "render_type": "cutout"
+}

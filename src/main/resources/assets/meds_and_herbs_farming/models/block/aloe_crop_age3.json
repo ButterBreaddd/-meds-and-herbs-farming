@@ -1,0 +1,9 @@
+{
+  "parent": "meds_and_herbs_farming:custom/aloeplant3",
+  "textures": {
+    "AloeWithFlowerTexture": "meds_and_herbs_farming:block/aloewithflowertexture",
+    "all": "meds_and_herbs_farming:block/aloeplantitem",
+    "particle": "meds_and_herbs_farming:block/aloeplantitem"
+  },
+  "render_type": "cutout"
+}

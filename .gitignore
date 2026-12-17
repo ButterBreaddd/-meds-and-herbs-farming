@@ -1,0 +1,18 @@
+# Gradle / 构建产物
+.gradle/
+build/
+run/
+
+# 本机专用：编译 classpath（含本机绝对路径）
+classpath.txt
+
+# 本体 jar 仅本地验证用，不随源码分发
+libs/
+
+# 图标候选（正式图标已放 src/main/resources/icon.png）
+icon_options/
+
+# IDE
+.idea/
+*.iml
+.vscode/

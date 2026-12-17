@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "entries": [
+    "meds_and_herbs_farming:straw_from_artemisia_crop",
+    "meds_and_herbs_farming:straw_from_artemisia",
+    "meds_and_herbs_farming:straw_from_cotton_crop",
+    "meds_and_herbs_farming:straw_from_cotton",
+    "meds_and_herbs_farming:straw_from_sweet_clover_crop",
+    "meds_and_herbs_farming:straw_from_sweet_clover"
+  ]
+}

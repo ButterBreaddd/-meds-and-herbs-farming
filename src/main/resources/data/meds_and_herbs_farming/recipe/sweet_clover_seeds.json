@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "meds_and_herbs:sweet_clover"
+    },
+    {
+      "item": "meds_and_herbs:sweet_clover"
+    }
+  ],
+  "result": {
+    "id": "meds_and_herbs_farming:sweet_clover_seeds",
+    "count": 4
+  }
+}

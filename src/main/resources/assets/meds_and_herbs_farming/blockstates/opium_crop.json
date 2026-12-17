@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age0"
+    },
+    "age=1": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age1"
+    },
+    "age=2": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age2"
+    },
+    "age=3": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age3"
+    },
+    "age=4": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age3"
+    },
+    "age=5": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age3"
+    },
+    "age=6": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age3"
+    },
+    "age=7": {
+      "model": "meds_and_herbs_farming:block/opium_crop_age3"
+    }
+  }
+}
