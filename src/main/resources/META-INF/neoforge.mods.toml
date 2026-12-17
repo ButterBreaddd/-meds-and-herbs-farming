@@ -8,6 +8,8 @@ modId="meds_and_herbs_farming"
 version="1.0.0"
 displayName="Meds and Herbs: Farming"
 logoFile="icon.png"
+displayURL="https://github.com/ButterBreaddd/-meds-and-herbs-farming"
+issueTrackerURL="https://github.com/ButterBreaddd/-meds-and-herbs-farming/issues"
 # 模组作者（原创代码/数据）；第三方素材署名放在 credits，别混在一起
 authors="Butter__Bread__"
 credits="Plant growth-stage textures and models from Meds and Herbs 1.20.1 by ChebyPattern (AFL-3.0)"

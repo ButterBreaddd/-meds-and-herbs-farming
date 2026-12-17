@@ -1,6 +1,7 @@
 # Meds and Herbs: Farming
 
 **Author:** Butter__Bread__
+**Source:** https://github.com/ButterBreaddd/-meds-and-herbs-farming
 
 Meds and Herbs 的附属模组，把 1.20.1 版里的**种子与分阶段种植**机制补进 1.21.1。
 
